@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: #0D192C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card-container {
+    background-color: #15263F;
+    width: 350px;
+    padding: 16px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.card-container img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card-container .card-body {
+    padding: 10px 12px;
+}
+
+.card-container .card-body h2 {
+    color: #ffffff;
+    margin: 12px 0;
+    font-size: 22px;
+}
+
+.card-container .card-body p {
+    color: #8BACD9;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.title-timing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.title-timing .title,
+.title-timing .timing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+.title-timing .title span {
+    color: #00FFF8;
+}
+
+.title-timing .timing span {
+    color: #8BACD9;
+}
+
+.content-avatar {
+    display: flex;
+    align-items: center;
+}
+
+hr {
+    margin: 20px 0;
+}
+
+.content-avatar img {
+    width: 33px;
+    height: 33px;
+}
+
+.content-avatar .content {
+    margin-left: 15px;
+}
+
+.content-avatar .content .text {
+    color: #8BACD9;
+}
+
+.content-avatar .content .author {
+    color: #ffffff;
+}
+
+.card-picture {
+    position: relative;
+}
+
+.card-picture:hover .hoverEffect {
+    position: absolute;
+    background-color: rgba(0, 255, 248, 0.5);
+    opacity: 0.5;
+    /* height: 50px; */
+    /* width: 50px; */
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-picture .hoverEffect {
+    display: none;
+}
+
+.card-container:has(.card-picture:hover) .card-body .author,
+.card-container:has(.card-picture:hover) .card-body h2 {
+    color: rgb(0, 255, 248);
+}
